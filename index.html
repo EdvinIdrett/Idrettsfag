@@ -1372,6 +1372,7 @@ buildCards();
 
 // Siste oppdateringer – legg nyeste øverst, behold maks 5
 const UPDATES = [
+  { date: "2026-12-09", nat: true, text: "Naturfag for SF har snik-landet på forsiden! Kapittel 2, 3 og 4 er klare, resten kommer etter hvert" },
   { date: "2026-11-11", text: "Kompetansemål og kjerneelementer fra læreplanene (LK20) er lagt inn på forsiden og i alle ferdige kapitler" },
   { date: "2026-11-11", text: "Kapittel 4: Organisering av norsk idrett har fått «Hva vet du fra før?», verdigrunnlaget og podkast" },
   { date: "2026-11-06", text: "Nytt kapittel: Hurtighetstrening, med menylinje for rask navigering" },
@@ -1390,7 +1391,12 @@ const UPDATES = [
   const ul = document.getElementById("updatesList");
   ul.innerHTML = UPDATES.slice(0, 5).map(u => {
     const d = new Date(u.date + "T12:00:00").toLocaleDateString("nb-NO", { day: "numeric", month: "long", year: "numeric" });
-    return `<li style="display:flex;gap:1rem;align-items:baseline;padding:0.6rem 0;border-top:1px solid var(--border);font-size:0.95rem;color:var(--text-mid);"><span style="font-weight:700;color:var(--text);min-width:8.5rem;font-size:0.85rem;">${d}</span><span style="flex:1;min-width:0;overflow-wrap:anywhere;">${u.text}</span></li>`;
+    const nat = u.nat;
+    const li = nat
+      ? "display:flex;gap:1rem;align-items:baseline;padding:0.6rem 0.7rem;margin:0.2rem 0;border-top:1px solid var(--border);border-left:4px solid #00C2A8;border-radius:8px;background:linear-gradient(90deg,rgba(0,194,168,.14),rgba(0,194,168,.04));font-size:0.95rem;color:#0B1F3A;"
+      : "display:flex;gap:1rem;align-items:baseline;padding:0.6rem 0;border-top:1px solid var(--border);font-size:0.95rem;color:var(--text-mid);";
+    const tag = nat ? '<span style="display:inline-block;margin-right:.5rem;padding:.1rem .5rem;border-radius:99px;background:#00C2A8;color:#0B1F3A;font-weight:800;font-size:.7rem;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;">\u{1F47D} Naturfag SF</span>' : "";
+    return `<li style="${li}"><span style="font-weight:700;color:var(--text);min-width:8.5rem;font-size:0.85rem;">${d}</span><span style="flex:1;min-width:0;overflow-wrap:anywhere;">${tag}${u.text}</span></li>`;
   }).join("");
 })();
 </script>
