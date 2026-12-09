@@ -466,6 +466,60 @@
       .subject-grid { grid-template-columns: 1fr; }
       .feature-strip { grid-template-columns: 1fr 1fr; }
     }
+  
+    /* ===== NATURFAG FOR SF (ekstra seksjon) ===== */
+    .nat{--n-navy:#0B1F3A;--n-navy2:#16305a;--n-teal:#00C2A8;--n-orange:#E85D26;scroll-margin-top:64px;margin-top:3rem;background:linear-gradient(160deg,var(--n-navy) 0%,var(--n-navy2) 100%);position:relative;padding:4.5rem 2rem 5rem;color:#fff;overflow:hidden}
+    .nat:before{content:"";position:absolute;right:-120px;top:-120px;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(0,194,168,.28),transparent 68%)}
+    .nat:after{content:"";position:absolute;left:-110px;bottom:-150px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(232,93,38,.2),transparent 70%)}
+    #naturfag{scroll-margin-top:70px}
+    .nat-wrap{max-width:1100px;margin:0 auto;position:relative;z-index:1}
+    .nat-badges{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem}
+    .nat-ribbon,.nat-sf,.nat-h2,.nat-sub,.nat-ch .nat-kap,.nat-ch h3,.nat-go,.nat-tile h4,.nat-tile-num{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase}
+    .nat-ribbon{display:inline-flex;align-items:center;gap:.5rem;background:var(--n-teal);color:var(--n-navy);font-weight:800;letter-spacing:.14em;font-size:.82rem;padding:.4rem 1rem;border-radius:999px}
+    .nat-sf{border:1.5px solid rgba(255,255,255,.55);color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.1em;padding:.35rem .9rem;border-radius:999px}
+    .nat-h2{font-size:clamp(2.6rem,6vw,4rem);font-weight:900;line-height:1;margin:1.1rem 0 .8rem;color:#fff}
+    .nat-h2 em{font-style:normal;color:var(--n-teal)}
+    .nat-lead{max-width:640px;color:rgba(255,255,255,.84);line-height:1.65;font-size:1rem}
+    .nat-note{margin-top:1.2rem;display:flex;gap:.7rem;align-items:flex-start;max-width:660px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.9rem 1.1rem;font-size:.86rem;line-height:1.55;color:rgba(255,255,255,.92)}
+    .nat-sub{font-size:1.3rem;font-weight:800;letter-spacing:.1em;color:#fff;margin:2.6rem 0 1rem;display:flex;align-items:center;gap:.8rem}
+    .nat-sub:after{content:"";flex:1;height:1px;background:rgba(255,255,255,.2)}
+    .nat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.3rem}
+    .nat-card{background:#fff;color:#0E1E35;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(0,0,0,.25);border-top:5px solid var(--n-teal)}
+    .nat-card.o{border-top-color:var(--n-orange)}
+    .nat-card.b{border-top-color:#5BA4D8}
+    .nat-ch{padding:1.4rem 1.5rem 1rem}
+    .nat-ch .nat-kap{font-weight:800;letter-spacing:.16em;font-size:.76rem;color:#00957f}
+    .nat-card.o .nat-kap{color:#c4470f}
+    .nat-card.b .nat-kap{color:#1A6FBA}
+    .nat-ch h3{font-size:clamp(1.35rem,6.4vw,1.7rem);font-weight:900;line-height:1.05;margin:.35rem 0 .5rem;color:#0E1E35;overflow-wrap:break-word;hyphens:manual}
+    .nat-grid{min-width:0}
+    @media (max-width:360px){.nat{padding-left:1.1rem;padding-right:1.1rem}.nat-grid{grid-template-columns:1fr}}
+    .nat-ch p{font-size:.82rem;color:#5A7A9A;line-height:1.55}
+    .nat-list{list-style:none;margin:0;padding:0;border-top:1px solid rgba(26,111,186,.15)}
+    .nat-list li{display:flex;gap:.7rem;padding:.55rem 1.5rem;font-size:.84rem;color:#2C4A6E;border-bottom:1px solid rgba(26,111,186,.07)}
+    .nat-list li i{font-style:normal;font-weight:700;color:#5A7A9A;min-width:28px;font-size:.78rem}
+    .nat-extras{padding:.75rem 1.5rem;font-size:.78rem;color:#5A7A9A;border-top:1px solid rgba(26,111,186,.15)}
+    .nat-tile-desc{font-size:.84rem;line-height:1.55;color:rgba(255,255,255,.82)}
+    .nat-go{margin-top:auto;display:flex;justify-content:space-between;align-items:center;background:var(--n-navy);color:#fff;padding:.9rem 1.5rem;font-weight:800;letter-spacing:.1em;font-size:.95rem;text-decoration:none;transition:background .2s}
+    .nat-go:hover{background:#00796a}
+    .nat-go small{font-family:"Inter",sans-serif;font-weight:500;text-transform:none;letter-spacing:0;opacity:.7;font-size:.72rem}
+    .nat-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
+    .nat-tile{background:rgba(255,255,255,.07);border:1.5px dashed rgba(255,255,255,.35);border-radius:12px;padding:1.1rem 1rem;display:flex;flex-direction:column;gap:.7rem}
+    .nat-tile-top{display:flex;align-items:center;gap:.8rem}
+    .nat-tile-num{flex:none;width:2rem;height:2rem;border-radius:50%;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.05rem;color:var(--n-teal)}
+    .nat-tile h4{font-size:.98rem;font-weight:800;line-height:1.15;color:#fff;min-width:0;overflow-wrap:break-word;hyphens:manual;letter-spacing:.01em}
+    .nat-tile-top{min-width:0;gap:.65rem}
+    .nat-tile details summary{cursor:pointer;font-size:.78rem;color:rgba(255,255,255,.75);list-style:none}
+    .nat-tile details summary::-webkit-details-marker{display:none}
+    .nat-tile details summary:before{content:"▸ ";color:var(--n-teal)}
+    .nat-tile details[open] summary:before{content:"▾ "}
+    .nat-list-sm{border-top:none;margin-top:.5rem}
+    .nat-list-sm li{padding:.3rem 0;font-size:.8rem;color:rgba(255,255,255,.82);border-bottom:1px solid rgba(255,255,255,.08)}
+    .nat-list-sm li i{color:rgba(255,255,255,.5)}
+    .nat-soon{margin-top:auto;align-self:flex-start;font-size:.78rem;font-weight:600;color:#fff;text-decoration:none;background:rgba(255,255,255,.12);border-radius:999px;padding:.3rem .8rem}
+    .nat-soon:hover{background:rgba(255,255,255,.22)}
+    .nat-foot{margin-top:2rem;font-size:.78rem;color:rgba(255,255,255,.65)}
+    .preview-badge{position:fixed;left:12px;bottom:12px;z-index:9999;background:#ffcc00;color:#0B1F3A;font:700 .72rem/1 "Inter",sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:.55rem .8rem;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
   </style>
   <link rel="icon" type="image/png" href="images/logo.png"/>
 </head>
@@ -475,6 +529,7 @@
   <div class="nav-logo"><a href="#" aria-label="Til toppen"><img class="nav-logo-img" src="images/logo.png" alt="Edvins Idrettslab"/></a></div>
   <ul class="nav-links">
     <li><a href="#emner">Emner</a></li>
+    <li><a href="#naturfag">Naturfag (SF)</a></li>
     <li><a href="#">Kapitler</a></li>
     <li><a href="#">Ressurser</a></li>
     <li><a href="#om">Om</a></li>
@@ -547,6 +602,75 @@
     <span class="section-count" id="cardCount">6 emner</span>
   </div>
   <div class="subject-grid" id="subjectGrid"></div>
+</section>
+
+<!-- NATURFAG FOR SF (ekstra, ikke idrettsfag) -->
+<section class="nat" id="naturfag">
+  <div class="nat-wrap">
+    <div class="nat-badges"><span class="nat-ribbon">🎁 Ekstra godbit</span><span class="nat-sf">Kun for studiespesialisering (SF)</span></div>
+    <h2 class="nat-h2 reveal">Naturfag <em>for SF</em></h2>
+    <p class="nat-lead reveal">Jobber du i naturfag på studiespesialisering? Her ligger kapitlene mine med teori, nøkkelbegreper, forsøk og spill – samlet på samme sted som idrettsfagene.</p>
+    <div class="nat-note reveal"><span>ℹ️</span><span><b>Merk:</b> Dette er ikke en del av idrettsfagene, men en bonus for elever og kolleger på SF. Idrettsfagene finner du øverst på siden.</span></div>
+
+    <h3 class="nat-sub reveal">Tilgjengelig nå</h3>
+    <div class="nat-grid">
+    <article class="nat-card b reveal">
+      <div class="nat-ch"><div class="nat-kap">Kapittel 2</div><h3>Kjemiske bindinger</h3><p>Atomer, åtteregelen og de tre sterke bindingene: ione-, kovalent og metallbinding.</p></div>
+      <div class="nat-extras">🔥 Forsøk · 🎮 Spill · 📝 Oppgaver</div>
+      <a class="nat-go" href="https://edvinidrett.github.io/Naturfag/kjemiske-bindinger.html" target="_blank" rel="noopener"><span>Åpne kapittel →</span><small>åpnes i ny fane</small></a>
+    </article>
+    <article class="nat-card o reveal">
+      <div class="nat-ch"><div class="nat-kap">Kapittel 3</div><h3>Karbonkjemi</h3><p>Karbonkretsløpet, hydrokarboner, alkoholer og karboksylsyrer.</p></div>
+      <div class="nat-extras">🔥 Forsøk · 🎮 Spill · 📚 Kompendium</div>
+      <a class="nat-go" href="https://edvinidrett.github.io/Naturfag/karbonkjemi.html" target="_blank" rel="noopener"><span>Åpne kapittel →</span><small>åpnes i ny fane</small></a>
+    </article>
+    <article class="nat-card t reveal">
+      <div class="nat-ch"><div class="nat-kap">Kapittel 4</div><h3>Næringsstoffene</h3><p>Karbohydrater, fett, proteiner, vitaminer og mineraler.</p></div>
+      <div class="nat-extras">🔥 Forsøk · 🧪 Påvisning · 🎮 Spill</div>
+      <a class="nat-go" href="https://edvinidrett.github.io/Naturfag/naeringsstoffer.html" target="_blank" rel="noopener"><span>Åpne kapittel →</span><small>åpnes i ny fane</small></a>
+    </article>
+    </div>
+
+    <h3 class="nat-sub reveal">Kommer etter hvert</h3>
+    <div class="nat-tiles">
+      <article class="nat-tile reveal">
+        <div class="nat-tile-top"><span class="nat-tile-num">1</span><h4>Universet og naturvitenskapen</h4></div>
+        <p class="nat-tile-desc">Hva naturvitenskap er, hvordan alt begynte med big bang, og hvordan vi håndterer usikkerhet og tar bærekraftige valg.</p>
+        <a class="nat-soon" href="#" onclick="showWerewolf(event)">🔒 Kommer snart</a>
+      </article>
+      <article class="nat-tile reveal">
+        <div class="nat-tile-top"><span class="nat-tile-num">5</span><h4>Helse og livsstil</h4></div>
+        <p class="nat-tile-desc">Kosthold, energibalanse og trening – og hva som skiller sunne vaner fra slanking, dietter og kosttilskudd.</p>
+        <a class="nat-soon" href="#" onclick="showWerewolf(event)">🔒 Kommer snart</a>
+      </article>
+      <article class="nat-tile reveal">
+        <div class="nat-tile-top"><span class="nat-tile-num">6</span><h4>Bølger og trådløs kommunikasjon</h4></div>
+        <p class="nat-tile-desc">Hvordan bølger og stråling frakter energi, fra lys og det elektromagnetiske spekteret til trådløs kommunikasjon.</p>
+        <a class="nat-soon" href="#" onclick="showWerewolf(event)">🔒 Kommer snart</a>
+      </article>
+      <article class="nat-tile reveal">
+        <div class="nat-tile-top"><span class="nat-tile-num">7</span><h4>Radioaktivitet</h4></div>
+        <p class="nat-tile-desc">Ioniserende stråling, de tre strålingstypene og halveringstid – og hvordan stråling brukes i diagnostikk og behandling.</p>
+        <a class="nat-soon" href="#" onclick="showWerewolf(event)">🔒 Kommer snart</a>
+      </article>
+      <article class="nat-tile reveal">
+        <div class="nat-tile-top"><span class="nat-tile-num">8</span><h4>Arv</h4></div>
+        <p class="nat-tile-desc">DNA, proteinsyntese og genetisk variasjon – og hvordan arv, mutasjoner og evolusjon henger sammen.</p>
+        <a class="nat-soon" href="#" onclick="showWerewolf(event)">🔒 Kommer snart</a>
+      </article>
+      <article class="nat-tile reveal">
+        <div class="nat-tile-top"><span class="nat-tile-num">9</span><h4>Bioteknologi og genteknologi</h4></div>
+        <p class="nat-tile-desc">Hvordan vi bruker levende organismer og DNA som verktøy: genmodifisering, assistert befruktning, kloning og DNA-analyser.</p>
+        <a class="nat-soon" href="#" onclick="showWerewolf(event)">🔒 Kommer snart</a>
+      </article>
+      <article class="nat-tile reveal">
+        <div class="nat-tile-top"><span class="nat-tile-num">10</span><h4>Bærekraftig utvikling</h4></div>
+        <p class="nat-tile-desc">Økosystemer, miljøgifter, klimaendringer og biologisk mangfold – og hva vi kan gjøre for å ta vare på helse og miljø.</p>
+        <a class="nat-soon" href="#" onclick="showWerewolf(event)">🔒 Kommer snart</a>
+      </article>
+    </div>
+    <p class="nat-foot">Naturfag-kapitlene åpnes på egne sider og teller ikke med i «emner»-tallet øverst på forsiden. Kapittelnavnene følger boken.</p>
+  </div>
 </section>
 
 <!-- VARULV POPUP -->
